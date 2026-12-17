@@ -1,0 +1,41 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  color: var(--white);
+  font-family: 'Roboto', sans-serif;
+  background:
+    linear-gradient(rgba(33, 33, 33, 0.5), rgba(0, 0, 0, 0.7)),
+    url('../assets/bg.avif') center/cover no-repeat;
+}
+
+.container {
+  margin: 0 auto;
+  max-width: 1200px;
+  padding: 20px 20px 0 20px;
+  text-align: center;
+  background:
+    linear-gradient(rgba(33, 33, 33, 0.5), rgba(0, 0, 0, 0.1)),
+    url('../assets/bg.avif') center/cover no-repeat fixed;
+}
+
+.form__email,
+.form__comments,
+.form__btn,
+.form__popover,
+.footer__socials-link {
+  border: none;
+  outline: none;
+}
+
+.form__email:focus-visible,
+.form__popover:focus-visible,
+.form__comments:focus-visible,
+.form__btn:focus-visible,
+.footer__socials-link:focus-visible .footer__socials-icon {
+  outline: 2px solid var(--white);
+  outline-offset: 3px;
+}

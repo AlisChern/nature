@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;900&display=swap" rel="stylesheet">
+
+  <link rel="icon" href="./assets/header-waterfall.avif" type="image/avif">
+
+  <link rel="preload" as="image" href="./assets/bg.avif" fetchpriority="high">
+
+  <!-- <link rel="stylesheet" href="./styles/index.css"> -->
+  <link rel="stylesheet" href="./styles/_variables.css">
+  <link rel="stylesheet" href="./styles/_basic.css">
+  <link rel="stylesheet" href="./styles/_header.css">
+  <link rel="stylesheet" href="./styles/_about.css">
+  <link rel="stylesheet" href="./styles/_gallery.css">
+  <link rel="stylesheet" href="./styles/_form.css">
+  <link rel="stylesheet" href="./styles/_footer.css">
+  <title>Awesome nature</title>
+</head>
+
+<body>
+  <div class="container">
+
+    <header class="header">
+      <h1 class="header__title">Awesome nature</h1>
+      <h2 class="header__subtitle">Magic places</h2>
+      <img src="./assets/header-waterfall.avif" alt="big waterfall" class="header__preview" width="600" height="350">
+    </header>
+
+
+    <main class="main">
+      <section class="about">
+        <h2 class="about__title">About Places</h2>
+        <div class="about__content">
+          <img class="about__content-preview" src="./assets/starry-sky.avif" alt="starry sky" width="300" height="250"
+            loading="lazy" decoding="async">
+
+          <div class="about__info">
+            <h3 class="about__info-subtitle">Wonderful world</h3>
+            <p class="about__info-desc">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi delectus, sequi placeat, ullam debitis,
+              officia facilis expedita obcaecati rerum accusamus natus maxime perspiciatis magni. Quisquam perferendis
+              quam iste maxime a.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery">
+        <h2 class="gallery__title">More photos</h2>
+        <div class="gallery__preview">
+          <img src="./assets/road.avif" alt="road" class="gallery__preview-img" width="300" height="200" loading="lazy"
+            decoding="async">
+
+          <img src="./assets/mountain.avif" alt="mountain" class="gallery__preview-img" width="300" height="200"
+            loading="lazy" decoding="async">
+
+          <img src="./assets/waterfall.avif" alt="waterfall in the forest" class="gallery__preview-img" width="300"
+            height="200" loading="lazy" decoding="async">
+
+          <img src="./assets/field.avif" alt="field" class="gallery__preview-img" width="300" height="200"
+            loading="lazy" decoding="async">
+
+          <img src="./assets/bridge.avif" alt="bridge" class="gallery__preview-img" width="300" height="200"
+            loading="lazy" decoding="async">
+
+          <img src="./assets/deer.avif" alt="a deer in the forest" class="gallery__preview-img" width="300" height="200"
+            loading="lazy" decoding="async">
+
+        </div>
+      </section>
+
+      <section class="form-section">
+        <h2 class="form__title">Share your Moments</h2>
+
+        <form class="form" action="./index.html" method="post" target="_blank" rel="noopener noreferrer">
+          <label class="form__label" for="email-id">Your email</label>
+          <input class="form__email" type="email" name="user-email" id="email-id" placeholder="your email here"
+            required>
+
+          <div class="form__wrapper">
+            <label class="form__label" for="comments-id">Any comments</label>
+            <button class="form__popover" type="button" popovertarget="popover-id"
+              aria-label="Open comments help">?</button>
+          </div>
+
+          <div class="form__popover-text" id="popover-id" popover>
+            Your experience is really important for us, please let us know!
+          </div>
+
+          <textarea class="form__comments" name="user-comments" id="comments-id" placeholder="leave a comment here"
+            required></textarea>
+
+          <button class="form__btn" type="submit">send</button>
+        </form>
+      </section>
+    </main>
+
+
+    <footer class="footer">
+      <address class="footer__socials">
+        <a class="footer__socials-link" href="http://vk.ru" target="_blank" rel="noopener noreferrer" aria-label="VK">
+          <img class="footer__socials-icon" src="./assets/vk.jpg" alt="vk logo" width="50" height="50" loading="lazy"
+            decoding="async">
+        </a>
+
+        <a class="footer__socials-link" href="http://ya.ru" target="_blank" rel="noopener noreferrer"
+          aria-label="Yandex">
+          <img class="footer__socials-icon" src="./assets/yandex.jpg" alt="yandex logo" width="50" height="50"
+            loading="lazy" decoding="async">
+        </a>
+      </address>
+
+      <span class="footer__rights">All rights reserved</span>
+    </footer>
+
+  </div>
+</body>
+
+</html>
